@@ -100,7 +100,7 @@ def hero(title, subtitle=None, emoji="📊"):
 
 @st.cache_data
 def load_data():
-    return pd.read_csv(r"E:\telco_cleaned.csv")
+    return pd.read_csv("telco_cleaned.csv")
 
 df = load_data()
 
@@ -108,7 +108,7 @@ df = load_data()
 # LOAD MODEL
 # ==========================
 
-model = joblib.load(r"E:\telco_churn_model.pkl")
+joblib.load("telco_churn_model.pkl")
 
 # ==========================
 # SIDEBAR
