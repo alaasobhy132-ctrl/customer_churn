@@ -108,7 +108,7 @@ df = load_data()
 # LOAD MODEL
 # ==========================
 
-joblib.load("telco_churn_model.pkl")
+model = joblib.load("telco_churn_model.pkl")
 
 # ==========================
 # SIDEBAR
